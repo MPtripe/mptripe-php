@@ -1,0 +1,7 @@
+
+# Composer dependencies
+/vendor/
+
+# Misc
+.DS_Store
+*.pem

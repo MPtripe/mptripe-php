@@ -1,0 +1,21 @@
+{
+    "name": "mptripe/mptripe-php",
+    "description": "Official PHP client for the MPtripe API",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "MPtripe",
+            "email": "dev@mptripe.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MPtripe\\": "src/"
+        }
+    }
+}
